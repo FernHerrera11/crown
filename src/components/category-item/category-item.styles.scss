@@ -42,7 +42,7 @@
   }
 
   .category-body-container {
-    height: 90px;
+    height: 110px;
     padding: 0 25px;
     display: flex;
     flex-direction: column;
@@ -64,5 +64,11 @@
       font-weight: lighter;
       font-size: 16px;
     }
+    span {
+      font-weight: lighter;
+      font-size: 16px;
+      padding: 0 10px;
+    }
+
   }
 }
