@@ -38,13 +38,16 @@ googleProvider.setCustomParameters({
 });
 
 export const auth = getAuth();
-export const signInWithGooglePopup = () =>
-  signInWithPopup(auth, googleProvider);
-export const signInWithGoogleRedirect = () =>
-  signInWithRedirect(auth, googleProvider);
+export const signInWithGooglePopup = () => signInWithPopup(auth, googleProvider);
+export const signInWithGoogleRedirect = () => signInWithRedirect(auth, googleProvider);
 
 export const db = getFirestore();
 
+//* Add a collection and documents to Firestore
+//* collectionKey: The name of the collection to add the documents to
+//* objectsToAdd: An array of objects to be added as documents in the collection
+//* field: The field to use as the document ID (optional)
+//* This function uses a batch write to add multiple documents to Firestore in a single operation.
 export const addCollectionAndDocuments = async (
   collectionKey,
   objectsToAdd,
